@@ -1,5 +1,7 @@
 # Planetary Starkiller
 
+![license](https://img.shields.io/github/license/TeamClockworks-RO108/PlanetaryStarkiller?style=flat-square) ![last commit](https://img.shields.io/github/last-commit/TeamClockworks-RO108/PlanetaryStarkiller?style=flat-square) ![status](https://img.shields.io/badge/status-working-green?style=flat-square) ![repo-size](https://img.shields.io/github/repo-size/TeamClockworks-RO108/PlanetaryStarkiller?style=flat-square) [![blazingly fast](https://blazingly.fast/api/badge.svg?repo=TeamClockworks-RO108%2FPlanetaryStarkiller)](https://blazingly.fast) 
+
 Starkiller is a 3D printed file that allows a Gobilda Yellow Jacket 84 RPM motor to transform to any of the following speeds: 6000 RPM, 1620 RPM, 1150 RPM, 435 RPM, 312 RPM. It works by replacing parts of the planetary gearbox with fixed stages. 
 
 The system also fits any other planetary gearbox from gobilda (not neccessarily the 84 RPM one) but we have selected the 84 RPM motor as the main focus because its planetary configuration can produce most of the other options.
